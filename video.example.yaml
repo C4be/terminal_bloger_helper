@@ -1,0 +1,48 @@
+input_dir: IN
+output_dir: OUT
+overwrite: false
+skip_existing: true
+fail_fast: false
+language: ""
+
+video:
+  resolution: horizontal-full-hd
+  width: null
+  height: null
+  fps: 90
+  duration: 20
+  intro_duration: 2
+  outro_duration: 2
+  codec: h264
+  quality: standard
+
+editor:
+  theme: dark
+  font_path: ""
+  font_size: null
+  auto_font_size: true
+  min_font_size: 14
+  max_font_size: 72
+  line_height: 1.35
+  line_numbers: true
+  tab_size: 4
+  wrap_lines: false
+  window_frame: true
+
+typing:
+  natural_typing: true
+  seed: 42
+  cursor_enabled: true
+  cursor_blink_interval: 0.5
+  cursor_width: 3
+
+audio:
+  enabled: true
+  path: keyboard.mp3
+  volume: 0.7
+
+scan:
+  recursive: true
+  include: ""
+  exclude: ""
+  max_file_size_mb: 5

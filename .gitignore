@@ -1,0 +1,64 @@
+# Secrets and machine-local configuration
+.env
+.env.*
+!.env.example
+/config.yaml
+/video.yaml
+/*.local.yaml
+/*.local.yml
+config.local.*
+
+# Go build artifacts and tooling output
+/bin/
+/build/
+/dist/
+/release/
+/terminal-bloger-helper
+/terminal-bloger-helper.exe
+*.exe
+*.test
+*.out
+coverage.out
+coverage-*.out
+coverage.html
+*.coverprofile
+*.prof
+*.pprof
+*.trace
+
+# Local Go workspace files
+go.work
+go.work.sum
+
+# Application runtime input/output
+/IN/
+/OUT/
+/logs/
+/tmp/
+*.log
+*.mov
+*.mp4
+*.mkv
+*.webm
+
+# Markdown responses generated in the repository root
+/20??????-??????-*.md
+
+# Temporary files left by editors or interrupted processes
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.cache/
+.tmp/
+
+# IDE settings
+.idea/
+.vscode/
+
+# Operating-system metadata
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
